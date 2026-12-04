@@ -91,7 +91,7 @@
 
 ## 要求
 
-- 带有 `lightcraft-cli` 的 **LightCraft**（已在 **0.4.0** 上测试），见 [平台](#平台)
+- 带有 `lightcraft-cli` 的 **LightCraft**（已在 **0.22.0** 上测试），见 [平台](#平台)
 - Node.js ≥ 20（通过 `.mcpb` 安装时 Claude Desktop 已自带）
 
 ## 安装
@@ -166,7 +166,7 @@ npm run pack:codex  # Codex 插件 zip
 在 Docker 中测试 Linux（先解压 `lightcraft-<版本>-linux-x86_64.tar.gz`）：
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/path/to/lightcraft-0.4.0-linux-x86_64:/opt/lightcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/path/to/lightcraft-0.22.0-linux-x86_64:/opt/lightcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## 许可证

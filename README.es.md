@@ -91,7 +91,7 @@ Las posiciones (rectángulos de recorte, puntos de máscara, manchas) son **norm
 
 ## Requisitos
 
-- **LightCraft** con `lightcraft-cli` (probado con **0.4.0**); ver [Plataformas](#plataformas)
+- **LightCraft** con `lightcraft-cli` (probado con **0.22.0**); ver [Plataformas](#plataformas)
 - Node.js ≥ 20 (incluido en Claude Desktop para instalaciones `.mcpb`)
 
 ## Instalación
@@ -166,7 +166,7 @@ npm run pack:codex  # zip de complemento para Codex
 Prueba de Linux en Docker (descomprime antes `lightcraft-<versión>-linux-x86_64.tar.gz`):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/ruta/a/lightcraft-0.4.0-linux-x86_64:/opt/lightcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/ruta/a/lightcraft-0.22.0-linux-x86_64:/opt/lightcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## Licencia

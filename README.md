@@ -91,7 +91,7 @@ Positions (crop rectangles, mask points, spots) are **normalized 0..1 from the t
 
 ## Requirements
 
-- **LightCraft** with `lightcraft-cli` (tested with **0.4.0**); see [Platforms](#platforms)
+- **LightCraft** with `lightcraft-cli` (tested with **0.22.0**); see [Platforms](#platforms)
 - Node.js ≥ 20 (bundled with Claude Desktop for `.mcpb` installs)
 
 ## Installation
@@ -166,7 +166,7 @@ npm run pack:codex  # Codex plugin zip
 Linux test in Docker (unpack `lightcraft-<version>-linux-x86_64.tar.gz` first):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/path/to/lightcraft-0.4.0-linux-x86_64:/opt/lightcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/path/to/lightcraft-0.22.0-linux-x86_64:/opt/lightcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## License

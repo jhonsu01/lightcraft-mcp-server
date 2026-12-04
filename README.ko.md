@@ -91,7 +91,7 @@
 
 ## 요구 사항
 
-- `lightcraft-cli`가 포함된 **LightCraft**(**0.4.0**에서 테스트), [플랫폼](#플랫폼) 참조
+- `lightcraft-cli`가 포함된 **LightCraft**(**0.22.0**에서 테스트), [플랫폼](#플랫폼) 참조
 - Node.js ≥ 20(`.mcpb`로 설치할 때는 Claude Desktop에 포함)
 
 ## 설치
@@ -166,7 +166,7 @@ npm run pack:codex  # Codex 플러그인 zip
 Docker에서 Linux 테스트(먼저 `lightcraft-<버전>-linux-x86_64.tar.gz` 압축 해제):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/path/to/lightcraft-0.4.0-linux-x86_64:/opt/lightcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/path/to/lightcraft-0.22.0-linux-x86_64:/opt/lightcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## 라이선스
