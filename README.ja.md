@@ -29,7 +29,7 @@
 
 | OS | インストールする LightCraft パッケージ | サーバーが自動で探す場所（設定不要） | 状態 |
 | --- | --- | --- | --- |
-| **Windows** 10/11（x64、x86、arm64） | MSI またはポータブル zip | `C:\Program Files\LightCraft`、`%LOCALAPPDATA%\Programs\LightCraft`、`PATH` | ✅ 検証済み（Windows 11） |
+| **Windows** 10/11（x64、x86、arm64） | MSI またはポータブル zip | `C:\Program Files\LightCraft`、`C:\Program Files\ArtCraft\LightCraft`、`%LOCALAPPDATA%\Programs\LightCraft`、`PATH` | ✅ 検証済み（Windows 11） |
 | **Linux**（x86_64、aarch64） | `.deb`、`.rpm` または `.tar.gz` | `/usr/bin`、`/usr/local/bin`、`/opt/lightcraft/bin`、`~/.local/bin`、`PATH` | ✅ 検証済み（Debian 12、画面なし） |
 | **macOS** 11+（Apple シリコンと Intel） | `.dmg`（アプリ）**と** `lightcraft-cli-<バージョン>-macos-universal.zip` | `/Applications/LightCraft.app`、`/usr/local/bin`、`/opt/homebrew/bin`、`~/.local/bin`、`~/bin`、`PATH` | 🟡 対応済み、Mac では未検証 |
 

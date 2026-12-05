@@ -29,7 +29,7 @@ Schwesterprojekt von [photocraft-mcp-server](https://github.com/jhonsu01/photocr
 
 | System | Zu installierendes LightCraft-Paket | Wo der Server es findet (ohne Einrichtung) | Status |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI oder portables Zip | `C:\Program Files\LightCraft`, `%LOCALAPPDATA%\Programs\LightCraft`, `PATH` | ✅ Geprüft (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI oder portables Zip | `C:\Program Files\LightCraft`, `C:\Program Files\ArtCraft\LightCraft`, `%LOCALAPPDATA%\Programs\LightCraft`, `PATH` | ✅ Geprüft (Windows 11) |
 | **Linux** (x86_64, aarch64) | `.deb`, `.rpm` oder `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/lightcraft/bin`, `~/.local/bin`, `PATH` | ✅ Geprüft (Debian 12, ohne Oberfläche) |
 | **macOS** 11+ (Apple Silicon und Intel) | `.dmg` (die App) **plus** `lightcraft-cli-<Version>-macos-universal.zip` | `/Applications/LightCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Unterstützt, noch nicht auf einem Mac getestet |
 
